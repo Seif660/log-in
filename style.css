@@ -1,0 +1,131 @@
+*{    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    width: 100%;
+    height: 600px;
+    background-image: url(/Firefox_wallpaper.png ) ;
+    background-repeat: no-repeat;
+    background-size:cover;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    color: white;
+}
+
+header{
+    display: flex;
+    color:white;
+    list-style: none;
+    padding: 20px 0 0 15px ;
+}
+
+header a {
+    text-decoration: none;
+    padding: 15px 15px 15px 15px;
+    color: whitesmoke;
+}
+
+a:hover{
+    border-bottom:solid 1px  ;
+    border-color: white;   
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.content{
+    width: 500px;
+    margin: 0 0 0 70px;
+    padding: 25px;
+}
+.content h1{
+    font-size: 100px;
+    letter-spacing: 5px;
+    padding-bottom: 10px;
+}
+
+.content h2{
+    font-size: 40px;
+    padding: 0 0 20px 0;
+}
+
+.log-in{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 500px;
+    padding: 20px ;
+    background: rgba(225, 225, 225, 0.2);
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 225, 225, 0.3);
+    margin: 0 80px 0 0;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    border-bottom: solid 1px;
+
+}
+
+ input{
+    width: 80%;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+    margin: 30px 0 0 35px ;
+    border: none;
+    border-bottom: solid white;
+    background-color: transparent;
+    color: white;
+    
+}
+
+input:focus{
+    outline: none;
+
+}
+input::placeholder{
+    color: rgba(225, 225, 225, 0.158);
+    font-size: 16px;
+}
+
+.logIn-btn{
+    padding: 40px;
+    
+
+}
+.logIn-btn button{
+    padding: 10px 110px;
+    background: rgba(225, 225, 225, 0.2);
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 225, 225, 0.3);
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    
+}
+
+#h-one{
+    display: flex;
+    justify-content: center;
+}
+
+.last{
+    display: flex;
+    justify-content: space-between;
+}
